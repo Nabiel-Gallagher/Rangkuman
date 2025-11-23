@@ -1,4 +1,4 @@
-# ✨ B. MATERI BAHASA INDONESIA
+# ✨ MATERI BAHASA INDONESIA
 ## 4️⃣ Teks LHO (Laporan Hasil Observasi)
 
 ### ⭐ Pengertian
